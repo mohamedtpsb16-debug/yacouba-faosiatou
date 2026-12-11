@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Abdoul &amp; Salimata – Mariage</title><meta name="description" content="Exemple d'invitation digitale Dream Moments – Mariage Prestige">
+<meta property="og:title" content="Abdoul &amp; Salimata – Mariage"><meta property="og:description" content="Exemple d'invitation digitale Dream Moments – Mariage Prestige">
+<meta name="theme-color" content="#fdf7f4"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+<style>:root{--paper:#fdf7f4;--ink:#2a1015;--accent:#c49a4a;--accent2:#8e2a3f;--accent3:#c49a4a;--accentdark:#7a1d30;--gatebg:radial-gradient(circle at 50% 35%,#8a2a3d,#4a0f1c);--gateink:#f8e9d4;--btn:linear-gradient(135deg,#8e2a3f,#5a1020);--btnink:#fff;--herobg:linear-gradient(180deg,#f8e6e6,#fdf7f4);--heroink:#2a1015;--card:#fff;--border:#eed9d6;--msgbg:#5a1020;--msgink:#f8e9d4;--outer:#ecdcd8;--tfont:"Playfair Display",serif;--envcol:#7d1f33;--envcol2:#962b42;--seal:#b8892f;--sealhi:#e6c57a}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;color:var(--ink);background:var(--outer);-webkit-font-smoothing:antialiased}
+.page{max-width:480px;margin:0 auto;background:var(--paper);position:relative;overflow:hidden;box-shadow:0 0 50px rgba(0,0,0,.15)}
+.title-font{font-family:var(--tfont)}
+#gate{position:fixed;inset:0;z-index:60;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px;
+  background:var(--gatebg);color:var(--gateink);transition:opacity 1s,visibility 1s,transform 1s}
+#gate.hide{opacity:0;visibility:hidden;transform:scale(1.04)}
+#gate .decor{width:240px;margin-bottom:18px}
+#gate small{font-family:"Cinzel",serif;font-weight:700;letter-spacing:4px;font-size:.8rem;opacity:.9}
+#gate h1{font-family:var(--tfont);font-weight:700;font-size:2.5rem;line-height:1.08;margin:14px 0}
+#gate button{margin-top:26px;font-family:"Cinzel",serif;font-weight:700;letter-spacing:2px;font-size:.85rem;padding:15px 28px;border:none;border-radius:40px;
+  color:var(--btnink);background:var(--btn);box-shadow:0 10px 26px rgba(0,0,0,.25);cursor:pointer;animation:pulse 2.4s infinite}
+@keyframes pulse{50%{transform:scale(1.05)}}
+.hero{text-align:center;padding:56px 24px 40px;background:var(--herobg);color:var(--heroink);position:relative}
+.hero .decor{width:250px;display:block;margin:0 auto 10px}
+.kicker{font-family:"Cinzel",serif;font-weight:700;letter-spacing:5px;font-size:.85rem;color:var(--accentdark)}
+.hero h2{font-family:var(--tfont);font-weight:900;font-size:2.7rem;line-height:1.05;margin:12px 0 6px}
+.hero .who{font-family:var(--tfont);font-style:italic;font-weight:700;font-size:2.2rem;color:var(--accentdark);line-height:1.1;margin-top:8px}
+.hero p{font-size:1.25rem;line-height:1.5;max-width:330px;margin:16px auto 0}
+.line{display:block;width:120px;height:2px;margin:18px auto;background:linear-gradient(90deg,transparent,var(--accent),transparent)}
+.sec{padding:40px 22px 10px;text-align:center}
+.sec-title{font-family:"Cinzel",serif;font-weight:700;letter-spacing:4px;font-size:1.05rem;color:var(--accentdark)}
+.sec-title::after{content:"";display:block;width:60px;height:2px;margin:10px auto 0;background:var(--accent)}
+.date-box{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:22px}
+.date-box .side{font-family:"Cinzel",serif;font-weight:700;font-size:.92rem;letter-spacing:2px;width:100px;padding:8px 0;border-top:2px solid var(--accent);border-bottom:2px solid var(--accent)}
+.date-box .day{width:90px;height:90px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--btn);color:var(--btnink);box-shadow:0 10px 22px rgba(0,0,0,.18)}
+.date-box .day b{font-family:var(--tfont);font-size:2.7rem}
+.year{font-family:"Cinzel",serif;font-weight:700;letter-spacing:6px;font-size:1.3rem;margin-top:12px;color:var(--accentdark)}
+.countdown{display:flex;justify-content:center;gap:9px;margin-top:20px}
+.countdown div{width:66px;padding:9px 0;border-radius:14px;background:var(--card);border:1px solid var(--border)}
+.countdown b{display:block;font-family:var(--tfont);font-size:1.6rem;line-height:1.1}
+.countdown small{font-size:.75rem;letter-spacing:1px;text-transform:uppercase;font-weight:700}
+.event{margin:18px auto 0;max-width:360px;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:24px 20px;box-shadow:0 10px 26px rgba(0,0,0,.06)}
+.event h4{font-family:"Cinzel",serif;font-weight:700;font-size:1.08rem;letter-spacing:2px;color:var(--accentdark)}
+.event .hour{font-family:var(--tfont);font-weight:700;font-size:1.7rem;margin-top:8px}
+.event .place{font-size:1.2rem;line-height:1.4;margin-top:6px}
+.btn{display:inline-block;margin-top:14px;padding:12px 22px;border-radius:40px;font-family:"Cinzel",serif;font-weight:700;font-size:.78rem;letter-spacing:1.5px;text-decoration:none;color:var(--btnink);background:var(--btn);border:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--accentdark);border:2px solid var(--accent)}
+.msg{margin:36px 22px 0;padding:30px 22px;border-radius:20px;background:var(--msgbg);color:var(--msgink);text-align:center}
+.msg p{font-style:italic;font-weight:700;font-size:1.3rem;line-height:1.5}
+.msg small{display:block;margin-top:10px;font-family:"Cinzel",serif;font-weight:700;letter-spacing:2px;font-size:.75rem;opacity:.85}
+.extra{font-size:1.2rem;line-height:1.5;margin-top:14px}
+.phones{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px}
+.phone{padding:10px 16px;border-radius:30px;background:var(--card);border:1px solid var(--border);font-weight:700;font-size:1.1rem}
+.closing{padding:44px 24px 50px;text-align:center;background:var(--herobg);color:var(--heroink);margin-top:40px}
+.closing p{font-style:italic;font-weight:700;font-size:1.5rem;line-height:1.4}
+.closing .who{font-family:var(--tfont);font-weight:700;font-size:2rem;color:var(--accentdark);margin-top:14px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity 1s,transform 1s}.reveal.in{opacity:1;transform:none}
+.confetti{position:fixed;top:-20px;width:9px;height:14px;z-index:5;opacity:.85;animation:fall linear infinite;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+.papillon .wingL{transform-origin:0 0;animation:flapL 1.6s ease-in-out infinite}.papillon .wingR{transform-origin:0 0;animation:flapR 1.6s ease-in-out infinite}
+@keyframes flapL{50%{transform:scaleX(.55)}}@keyframes flapR{50%{transform:scaleX(.55)}}
+.papillon{animation:hover 4s ease-in-out infinite}@keyframes hover{50%{transform:translateY(-8px)}}
+#env{position:fixed;inset:0;z-index:70;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--gatebg);color:var(--gateink);text-align:center;transition:opacity 1s,visibility 1s}
+#env.gone{opacity:0;visibility:hidden}
+#env small{font-family:"Cinzel",serif;font-weight:700;letter-spacing:4px;font-size:.8rem}
+#env h1{font-family:var(--tfont);font-weight:700;font-size:2.2rem;margin:10px 0 34px}
+.envelope{position:relative;width:310px;height:210px;perspective:900px;cursor:pointer}
+.envelope .back{position:absolute;inset:0;background:var(--envcol);border-radius:6px;box-shadow:0 20px 40px rgba(0,0,0,.35)}
+.envelope .card{position:absolute;left:18px;right:18px;top:14px;height:180px;background:var(--paper);border-radius:4px;transition:transform 1s .7s ease;display:flex;align-items:center;justify-content:center;
+  font-family:var(--tfont);font-style:italic;font-weight:700;font-size:1.5rem;color:var(--accentdark)}
+.envelope .front{position:absolute;inset:0;border-radius:6px;background:linear-gradient(to top right,transparent calc(50% - 1px),rgba(0,0,0,.14) 50%,transparent calc(50% + 1px)) left/50% 100% no-repeat,linear-gradient(to top left,transparent calc(50% - 1px),rgba(0,0,0,.14) 50%,transparent calc(50% + 1px)) right/50% 100% no-repeat,var(--envcol2);z-index:2}
+.envelope .flap{position:absolute;left:0;right:0;top:0;height:120px;transform-origin:top;transition:transform .8s ease;z-index:3}
+.envelope .flap::before{content:"";position:absolute;inset:0;background:var(--envcol);clip-path:polygon(0 0,100% 0,50% 100%);filter:drop-shadow(0 3px 2px rgba(0,0,0,.3))}
+.envelope .seal{position:absolute;left:50%;top:92px;width:70px;height:70px;margin-left:-35px;border-radius:50%;z-index:4;display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(circle at 35% 30%,var(--sealhi),var(--seal));box-shadow:0 4px 10px rgba(0,0,0,.35),inset 0 0 0 5px rgba(0,0,0,.12);color:#fff8e6;font-family:var(--tfont);font-style:italic;font-weight:700;font-size:1.3rem;transition:transform .5s,opacity .5s}
+.envelope.open .seal{transform:scale(1.4);opacity:0}.envelope.open .flap{transform:rotateX(180deg);z-index:1}.envelope.open .card{transform:translateY(-130px);z-index:5}
+#env .hint{margin-top:34px;font-family:"Cinzel",serif;font-weight:700;letter-spacing:2px;font-size:.8rem;animation:pulse 2s infinite}
+.mapbox{margin-top:14px;border-radius:14px;overflow:hidden;border:1px solid var(--border)}.mapbox iframe{display:block;width:100%;height:190px;border:0}
+.form{max-width:360px;margin:16px auto 0;text-align:left;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:20px}
+.form label{display:block;font-weight:700;font-size:1.05rem;margin:10px 0 4px}
+.form input,.form select,.form textarea{width:100%;padding:12px;border-radius:12px;border:1.5px solid var(--border);font:inherit;font-size:1.1rem;background:#fff;color:var(--ink)}
+.form textarea{min-height:90px}.form .opts{display:flex;gap:8px}.form .opts label{flex:1;margin:0;padding:10px;border:1.5px solid var(--border);border-radius:12px;text-align:center;cursor:pointer}
+.form .opts input{display:none}.form .opts input:checked+span{color:var(--accentdark);font-weight:700}.form .opts label:has(input:checked){border-color:var(--accent);background:rgba(0,0,0,.03)}
+.form .btn{width:100%;margin-top:16px}
+.qr{display:block;margin:16px auto 0;width:170px;height:170px;border-radius:12px;border:8px solid #fff;box-shadow:0 8px 20px rgba(0,0,0,.12)}
+#music{position:fixed;right:14px;bottom:18px;z-index:50;width:48px;height:48px;border-radius:50%;border:none;background:var(--btn);color:var(--btnink);font-size:1.2rem;box-shadow:0 6px 16px rgba(0,0,0,.25);display:none}
+
+</style></head><body>
+<div id="env"><small>MARIAGE</small><h1>Abdoul &amp; Salimata</h1>
+<div class="envelope" id="envelope" onclick="openEnv()"><div class="back"></div><div class="card">Vous êtes invités</div><div class="front"></div><div class="flap"></div><div class="seal">A&amp;S</div></div>
+<p class="hint">TOUCHEZ LE CACHET</p></div>
+
+<main class="page">
+<header class="hero"><svg viewBox="0 0 300 120" class="decor"><g fill="none" stroke="var(--accent)" stroke-width="1.6">
+  <path d="M20 100 C 80 60 120 90 150 40 C 180 90 220 60 280 100"/></g>
+  <g fill="var(--accent2)"><circle cx="150" cy="36" r="10"/><circle cx="138" cy="30" r="7"/><circle cx="162" cy="30" r="7"/><circle cx="150" cy="22" r="7"/></g>
+  <g fill="var(--accent)"><ellipse cx="90" cy="76" rx="12" ry="5" transform="rotate(-30 90 76)"/><ellipse cx="210" cy="76" rx="12" ry="5" transform="rotate(30 210 76)"/><ellipse cx="60" cy="88" rx="10" ry="4" transform="rotate(-10 60 88)"/><ellipse cx="240" cy="88" rx="10" ry="4" transform="rotate(10 240 88)"/></g></svg><p class="kicker reveal">AVEC LA GRÂCE D'ALLAH</p><h2 class="reveal">MARIAGE</h2>
+<p class="who reveal">Abdoul &amp; Salimata</p><span class="line"></span><p class="reveal">C'est avec une immense joie que les familles <strong>Sawadogo</strong> et <strong>Traoré</strong> vous convient à l'union de leurs enfants.</p></header>
+<section class="sec"><h3 class="sec-title reveal">LA DATE</h3>
+<div class="date-box reveal"><div class="side">SAMEDI</div><div class="day"><b>15</b></div><div class="side">MAI</div></div>
+<p class="year reveal">2027</p><div class="countdown reveal" id="cd"></div></section>
+<section class="sec"><h3 class="sec-title reveal">LE PROGRAMME</h3><div class="event reveal"><h4>CÉRÉMONIE</h4><p class="hour">10h00</p>
+<p class="place"><strong>Ouaga 2000</strong><br>Domicile de la mariée</p>
+<div class="mapbox"><iframe loading="lazy" src="https://maps.google.com/maps?q=Ouaga%202000%2C%20Ouagadougou&z=14&output=embed" title="Carte"></iframe></div>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Ouaga%202000%2C%20Ouagadougou" target="_blank" rel="noopener">📍 ITINÉRAIRE</a></div><div class="event reveal"><h4>RÉCEPTION</h4><p class="hour">19h00</p>
+<p class="place"><strong>Koulouba</strong><br>Salle des fêtes</p>
+<div class="mapbox"><iframe loading="lazy" src="https://maps.google.com/maps?q=Koulouba%2C%20Ouagadougou&z=14&output=embed" title="Carte"></iframe></div>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Koulouba%2C%20Ouagadougou" target="_blank" rel="noopener">📍 ITINÉRAIRE</a></div><p class="extra reveal"><strong>Dress code :</strong> bordeaux, or ou blanc</p>
+<button class="btn alt reveal" id="calBtn" style="margin-top:22px">📅 AJOUTER À MON CALENDRIER</button></section>
+<div class="msg reveal"><p>« Et parmi Ses signes, Il a créé de vous des épouses pour que vous trouviez la quiétude auprès d'elles. »</p><small>SOURATE AR-RÛM · 30:21</small></div>
+<section class="sec"><h3 class="sec-title reveal">CONFIRMEZ VOTRE PRÉSENCE</h3>
+<div class="form reveal"><label>Votre nom</label><input id="rn" placeholder="Ex. : Awa Ouédraogo">
+<label>Serez-vous présent(e) ?</label><div class="opts"><label><input type="radio" name="rp" value="Oui, je serai présent(e)" checked><span>Oui</span></label><label><input type="radio" name="rp" value="Non, je ne pourrai pas venir"><span>Non</span></label></div>
+<label>Nombre de personnes</label><select id="rc"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+<button class="btn" onclick="rsvp()">ENVOYER MA RÉPONSE</button></div></section>
+<section class="sec"><h3 class="sec-title reveal">MOTS DOUX</h3><p class="extra reveal">Laissez un petit message, il sera transmis directement.</p>
+<div class="form reveal"><label>Votre nom</label><input id="mn" placeholder="Votre nom"><label>Votre message</label><textarea id="mm" placeholder="Félicitations…"></textarea>
+<button class="btn" onclick="motdoux()">ENVOYER MON MESSAGE</button></div></section>
+<section class="sec"><h3 class="sec-title reveal">PARTAGER L'INVITATION</h3><p class="extra reveal">Scannez ce QR code pour ouvrir l'invitation.</p><img class="qr reveal" id="qr" alt="QR code de l'invitation"></section>
+<section class="sec"><h3 class="sec-title reveal">CONTACTS</h3><div class="reveal" style="margin-top:16px"><div class="kicker" style="font-size:.75rem">FAMILLE SAWADOGO</div><div class="phones"><span class="phone">📞 XX XX XX XX</span></div></div><div class="reveal" style="margin-top:16px"><div class="kicker" style="font-size:.75rem">FAMILLE TRAORÉ</div><div class="phones"><span class="phone">📞 XX XX XX XX</span></div></div></section>
+<footer class="closing"><p class="reveal">Votre présence sera notre plus beau cadeau.</p><p class="who reveal">Abdoul &amp; Salimata</p></footer>
+</main>
+<!-- DREAM MOMENTS -->
+<style>
+  .dm-sign{max-width:480px;margin:0 auto;background:#14241d;color:#f4ecd8;text-align:center;padding:30px 22px 36px;font-family:Georgia,serif}
+  .dm-sign .dm-logo{font-family:"Cinzel","Cormorant Garamond",Georgia,serif;font-weight:700;letter-spacing:5px;font-size:1.05rem;color:#e2c27a}
+  .dm-sign .dm-logo span{display:block;font-size:.62rem;letter-spacing:4px;color:#cfc6b0;margin-top:4px;font-weight:600}
+  .dm-sign p{font-size:1.02rem;line-height:1.5;margin:14px auto 0;max-width:300px;color:#efe7d4}
+  .dm-sign a{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:12px 22px;border-radius:40px;background:#25d366;color:#fff;
+    font-family:Arial,sans-serif;font-weight:700;font-size:.92rem;text-decoration:none;box-shadow:0 6px 16px rgba(0,0,0,.3)}
+  .dm-sign a svg{width:18px;height:18px}
+  .dm-demo{position:fixed;top:10px;left:50%;transform:translateX(-50%);z-index:40;background:rgba(20,36,29,.88);color:#f4ecd8;
+    font-family:Arial,sans-serif;font-size:.7rem;font-weight:700;letter-spacing:1.5px;padding:6px 14px;border-radius:20px;pointer-events:none}
+</style>
+<div class="dm-demo">EXEMPLE · DREAM MOMENTS</div>
+<section class="dm-sign">
+  <div class="dm-logo">✦ DREAM MOMENTS ✦<span>INVITATIONS DIGITALES</span></div>
+  <p>Cette invitation est un exemple. Mariage, dot, baptême, anniversaire, soutenance… Recevez la vôtre sous 48h.</p>
+  <a href="https://wa.me/22655572567?text=Bonjour%20Dream%20Moments%2C%20je%20souhaite%20commander%20une%20invitation%20digitale%20%F0%9F%92%8C" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>
+    Commander sur WhatsApp
+  </a>
+</section>
+
+<audio id="bgm" src="../musique.mp3" loop preload="auto"></audio><button id="music" onclick="toggleMusic()" aria-label="Musique">♪</button>
+<script>
+const RSVP="22655572567";const NOM="Mariage d'Abdoul & Salimata";
+function wa(t){window.open("https://wa.me/"+RSVP+"?text="+encodeURIComponent(t),"_blank");}
+function rsvp(){const n=document.getElementById("rn").value.trim()||"(nom non indiqué)";const r=document.querySelector("input[name=rp]:checked").value;const c=document.getElementById("rc").value;
+wa("[Confirmation – "+NOM+"]\nNom : "+n+"\nRéponse : "+r+"\nNombre de personnes : "+c);}
+function motdoux(){const n=document.getElementById("mn").value.trim()||"Un invité";const m=document.getElementById("mm").value.trim();if(!m){alert("Écrivez votre message");return;}wa("[Mot doux – "+NOM+"]\nDe : "+n+"\n"+m);}
+document.getElementById("qr").src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&margin=8&data="+encodeURIComponent(location.href.split("?")[0]);
+const bgm=document.getElementById("bgm"),mb=document.getElementById("music");
+function startMusic(){mb.style.display="block";bgm.volume=.5;bgm.play().then(()=>mb.textContent="♪").catch(()=>mb.textContent="▶");}
+function toggleMusic(){if(bgm.paused){bgm.play();mb.textContent="♪";}else{bgm.pause();mb.textContent="▶";}}
+function openEnv(){document.getElementById("envelope").classList.add("open");startMusic();setTimeout(()=>document.getElementById("env").classList.add("gone"),2300);}
+const target=Date.UTC(2027,4,15,10,0,0);
+function tick(){const el=document.getElementById("cd");let s=Math.floor((target-Date.now())/1000);
+if(s<=0){el.innerHTML='<p style="font-size:1.5rem;font-style:italic">C\'est le grand jour !</p>';return;}
+const v=[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60],l=["Jours","Heures","Min","Sec"];
+el.innerHTML=v.map((n,i)=>`<div><b>${String(n).padStart(2,"0")}</b><small>${l[i]}</small></div>`).join("");}
+tick();setInterval(tick,1000);
+document.getElementById("calBtn").onclick=()=>{const p=n=>String(n).padStart(2,"0");const ds="2027"+p(5)+p(15);
+const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Dream Moments//FR","BEGIN:VEVENT","UID:"+ds+"-mariage-prestige@dream-moments","DTSTAMP:"+ds+"T000000Z",
+"DTSTART:"+ds+"T"+p(10)+"0000Z","DTEND:"+ds+"T"+p(Math.min(10+6,23))+"0000Z","SUMMARY:Mariage d'Abdoul & Salimata","END:VEVENT","END:VCALENDAR"].join("\r\n");
+const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([ics],{type:"text/calendar"}));a.download="mariage-prestige.ics";a.click();};
+function openGate(){document.getElementById("gate").classList.add("hide");startMusic();}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script></body></html>
